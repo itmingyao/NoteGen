@@ -1,0 +1,4 @@
+interface:
+  display_name: "网课 AI 学习笔记"
+  short_description: "批量读取课程、逐字稿与配套课件并生成结构完整的费曼学习笔记"
+  default_prompt: "使用 $course-note-ai 读取课程和配套课件，只生成经过结构校验的费曼学习笔记。"
