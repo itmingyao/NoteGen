@@ -1,0 +1,33 @@
+{
+  "name": "course-note-ai",
+  "version": "0.2.0",
+  "description": "将课程音视频、逐字稿和配套课件整理成经过结构校验的费曼学习笔记。",
+  "author": {
+    "name": "itmingyao",
+    "url": "https://github.com/itmingyao"
+  },
+  "homepage": "https://github.com/itmingyao/NoteGen",
+  "repository": "https://github.com/itmingyao/NoteGen",
+  "keywords": [
+    "course-notes",
+    "feynman",
+    "transcription",
+    "study"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "网课 AI 学习笔记",
+    "shortDescription": "把课程和课件整理成费曼学习笔记",
+    "longDescription": "读取课程音视频、逐字稿和配套课件，调用用户配置的 OpenAI 兼容 API，只生成经过完整性校验的 Markdown 费曼学习笔记。",
+    "developerName": "itmingyao",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "websiteURL": "https://github.com/itmingyao/NoteGen",
+    "defaultPrompt": [
+      "把这门课程和配套课件整理成费曼学习笔记。",
+      "批量读取课程目录，只生成结构完整的学习笔记。"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+# Copy this file to ~/.course-note-ai/config.toml and edit it.
+# Keep the API key in the named environment variable, not in this file.
+
+[language_model_api]
+base_url = "https://api.example.com/v1"
+api_key_source = "env"
+api_key_env = "COURSE_NOTE_API_KEY"
+model = "example-language-model"
+wire_api = "responses"
+trust_env = true
+
+[transcription_api]
+base_url = "https://api.example.com/v1"
+api_key_source = "env"
+api_key_env = "COURSE_NOTE_API_KEY"
+model = "example-transcription-model"
+trust_env = true
+
+[pipeline]
+language = "zh"
+audience = "零基础学习者"
+chunk_seconds = 600
+max_input_chars = 120000
+target_chars = 14000
+workers = 2
+retries = 1
+connect_timeout = 30
+read_timeout = 1200
+output_dir = "./course-notes"
